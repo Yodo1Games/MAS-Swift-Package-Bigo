@@ -13,7 +13,7 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.4"),
         .package(url: "https://github.com/bigo-ads/BigoADS-Swift-Package.git", exact: "6.1.0"),
-        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.5"),
+        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.6"),
     ],
     targets: [
         // ==================== Yodo1MasMediationBigo ====================
@@ -29,7 +29,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Yodo1MasMediationBigo",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationBigo/Yodo1MasMediationBigo-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationBigo/Yodo1MasMediationBigo-5.0.0-beta.6.zip",
             checksum: "50fd39da27a4c521bde22552efed644fec2b8700df7c1664ee2558d87f7bbef4"
         ),
         // ==================== Yodo1MasMediationBigo-AppLovinMediationBigoAdsAdapter ====================
@@ -44,7 +44,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationBigoAdsAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationBigo/AppLovinMediationBigoAdsAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationBigo/AppLovinMediationBigoAdsAdapter-5.0.0-beta.6.zip",
             checksum: "e1f1c9772e0104b43d08d37c354994e388c0a4e8b99223931a6a56df92298c7f"
         ),
     ]
